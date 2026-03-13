@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body {
+            width: 260px;
+            padding: 16px;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            text-align: center;
+            background-color: #ffffff;
+            margin: 0;
+        }
+        h3 {
+            margin-top: 0;
+            color: #202124;
+            font-size: 16px;
+        }
+        button {
+            background-color: #1a73e8; /* Azul clásico de Google */
+            color: white;
+            border: none;
+            padding: 10px 16px;
+            font-size: 14px;
+            border-radius: 4px;
+            cursor: pointer;
+            width: 100%;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+        button:hover {
+            background-color: #1557b0;
+        }
+        p {
+            font-size: 12px;
+            color: #5f6368;
+            margin-top: 12px;
+            margin-bottom: 0;
+        }
+    </style>
+</head>
+<body>
+    <h3>Ojo Digital IA</h3>
+    <button id="btnAnalizar">Analizar Pantalla</button>
+
+<button id="btnDetener" style="background-color: #ff4444; color: white;">Detener Audio 🛑</button>
+
+    <p id="statusText">Listo para escanear.</p>
+    
+    <script src="popup.js"></script>
+</body>
+</html>

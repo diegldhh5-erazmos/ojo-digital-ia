@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Ojo Digital - Asistente de Accesibilidad",
+  "version": "1.0",
+  "description": "Asistente visual inteligente con IA para describir interfaces web.",
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "permissions": [
+    "activeTab",
+    "tts"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background" : {
+    "service_worker": "background.js"
+  }
+}
